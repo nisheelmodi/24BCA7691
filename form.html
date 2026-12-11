@@ -1,299 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Create Account</title>
-  <!-- Google Font (Roboto) -->
-  <link href="https://googleapis.com" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Roboto', sans-serif;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color: #f4f4f4;
-      padding: 20px;
-    }
-
-    /* Outer Dark Slate-Teal Frame matching the slide */
-    .outer-frame {
-      background: linear-gradient(135deg, #2d5a6b 0%, #4b7989 100%);
-      padding: 22px 28px;
-      border-radius: 4px;
-      width: 100%;
-      max-width: 720px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
-    }
-
-    /* White Inner Form Card */
-    .signup-card {
-      background-color: #ffffff;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid #d1d1d1;
-    }
-
-    /* Top Header Bar */
-    .form-header {
-      background-color: #eff0f1;
-      padding: 16px 0;
-      text-align: center;
-      border-bottom: 1px solid #cccccc;
-    }
-
-    .form-header h2 {
-      color: #666666;
-      font-size: 26px;
-      font-weight: 500;
-    }
-
-    /* Form Content Area */
-    .form-body {
-      padding: 20px 35px 10px;
-    }
-
-    .row {
-      display: flex;
-      gap: 22px;
-    }
-
-    .row .form-group {
-      flex: 1;
-    }
-
-    .form-group {
-      margin-bottom: 15px;
-    }
-
-    /* Mint-Teal Labels */
-    .form-group > label {
-      display: block;
-      color: #1bba93;
-      font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 5px;
-    }
-
-    /* Inputs, Dropdown, and Textarea */
-    input[type="text"],
-    input[type="email"],
-    input[type="password"],
-    input[type="number"],
-    select,
-    textarea {
-      width: 100%;
-      padding: 7px 10px;
-      border: 1px solid #d6d6d6;
-      border-radius: 4px;
-      font-size: 13px;
-      color: #333333;
-      background-color: #ffffff;
-      outline: none;
-    }
-
-    input::placeholder {
-      color: #bbbbbb;
-    }
-
-    input:focus,
-    select:focus,
-    textarea:focus {
-      border-color: #1bba93;
-    }
-
-    /* Radio & Checkbox Row */
-    .options-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding-top: 4px;
-    }
-
-    .options-group label {
-      font-size: 13px;
-      color: #555555;
-      font-weight: 400;
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      cursor: pointer;
-    }
-
-    /* Income Slider & Green 20K Badge */
-    .income-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding-top: 3px;
-    }
-
-    .income-row input[type="range"] {
-      flex: 1;
-      accent-color: #1bba93;
-      cursor: pointer;
-    }
-
-    .income-badge {
-      background-color: #1bba93;
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 4px;
-      min-width: 42px;
-      text-align: center;
-    }
-
-    /* File Input */
-    .file-input {
-      font-size: 12px;
-      color: #555555;
-      padding-top: 3px;
-    }
-
-    /* Bottom Footer Bar */
-    .form-footer {
-      background-color: #eff0f1;
-      padding: 12px 35px;
-      text-align: right;
-      border-top: 1px solid #cccccc;
-    }
-
-    .create-btn {
-      background-color: #1bba93;
-      color: #ffffff;
-      border: none;
-      padding: 9px 26px;
-      font-size: 14px;
-      font-weight: 500;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-
-    .create-btn:hover {
-      background-color: #169c7b;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <!-- Linking your style.css file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Outer Dark Teal Frame matching the slide -->
-  <div class="outer-frame">
-    <form class="signup-card" onsubmit="alert('Account Created Successfully!'); return false;">
-      
-      <!-- Header -->
-      <div class="form-header">
-        <h2>Create Account</h2>
-      </div>
-
-      <!-- Body -->
-      <div class="form-body">
-        
-        <!-- First name & Last name -->
-        <div class="row">
-          <div class="form-group">
-            <label for="fname">First name *</label>
-            <input type="text" id="fname" placeholder="enter your first name" required>
-          </div>
-          <div class="form-group">
-            <label for="lname">Last name</label>
-            <input type="text" id="lname" placeholder="enter your last name">
-          </div>
-        </div>
-
-        <!-- Email -->
-        <div class="form-group">
-          <label for="email">Email*</label>
-          <input type="email" id="email" placeholder="enter your email" required>
-        </div>
-
-        <!-- Password & Confirm Password -->
-        <div class="row">
-          <div class="form-group">
-            <label for="pass">Password *</label>
-            <input type="password" id="pass" placeholder="enter your password" required>
-          </div>
-          <div class="form-group">
-            <label for="cpass">Confirm Password *</label>
-            <input type="password" id="cpass" placeholder="enter your password again" required>
-          </div>
-        </div>
-
-        <!-- Gender & Hobbies -->
-        <div class="row">
-          <div class="form-group">
-            <label>Gender:</label>
-            <div class="options-group">
-              <label><input type="radio" name="gender" value="male"> Male</label>
-              <label><input type="radio" name="gender" value="female"> Female</label>
+    <div class="page-wrapper">
+        <form onsubmit="return validateForm()">
+            <!-- Header -->
+            <div class="form-header">
+                <h1>Create Account</h1>
             </div>
-          </div>
-          <div class="form-group">
-            <label>Hobbies</label>
-            <div class="options-group">
-              <label><input type="checkbox" value="music"> Music</label>
-              <label><input type="checkbox" value="sports"> Sports</label>
-              <label><input type="checkbox" value="travel"> Travel</label>
-              <label><input type="checkbox" value="movies"> Movies</label>
+
+            <!-- Body -->
+            <div class="form-body">
+                <!-- First name & Last name -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">First name *</label>
+                        <input type="text" id="fname" placeholder="enter your first name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Last name</label>
+                        <input type="text" id="lname" placeholder="enter your last name">
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group full-width">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" placeholder="enter your email" required>
+                </div>
+
+                <!-- Password & Confirm Password -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pass">Password *</label>
+                        <input type="password" id="pass" placeholder="enter your password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cpass">Confirm Password *</label>
+                        <input type="password" id="cpass" placeholder="enter your password again" required>
+                    </div>
+                </div>
+
+                <!-- Gender & Hobbies -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Gender:</label>
+                        <div class="inline-options">
+                            <label class="option-label">
+                                <input type="radio" name="gender" value="male"> Male
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="gender" value="female"> Female
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Hobbies</label>
+                        <div class="inline-options">
+                            <label class="option-label">
+                                <input type="checkbox" value="music"> Music
+                            </label>
+                            <label class="option-label">
+                                <input type="checkbox" value="sports"> Sports
+                            </label>
+                            <label class="option-label">
+                                <input type="checkbox" value="travel"> Travel
+                            </label>
+                            <label class="option-label">
+                                <input type="checkbox" value="movies"> Movies
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Source of Income & Income Slider -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="source">Source of Income</label>
+                        <select id="source">
+                            <option value="employed">Employed</option>
+                            <option value="self-employed">Self-Employed</option>
+                            <option value="student">Student</option>
+                            <option value="unemployed">Unemployed</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="income">Income</label>
+                        <div class="range-container">
+                            <input type="range" id="income" min="0" max="100" value="20" 
+                                   oninput="document.getElementById('income-label').innerText = this.value + 'K'">
+                            <span id="income-label" class="range-badge">20K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upload Profile Picture & Age -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="profile">Upload Profile Picture</label>
+                        <input type="file" id="profile">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" value="18" min="1" max="120">
+                    </div>
+                </div>
+
+                <!-- Bio -->
+                <div class="form-group full-width">
+                    <label for="bio">Bio</label>
+                    <textarea id="bio" rows="3"></textarea>
+                </div>
             </div>
-          </div>
-        </div>
 
-        <!-- Source of Income & Income Slider -->
-        <div class="row">
-          <div class="form-group">
-            <label for="source">Source of Income</label>
-            <select id="source">
-              <option value="employed">Employed</option>
-              <option value="self-employed">Self-Employed</option>
-              <option value="student">Student</option>
-              <option value="unemployed">Unemployed</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="income">Income</label>
-            <div class="income-row">
-              <input type="range" id="income" min="0" max="100" value="20" oninput="document.getElementById('income-label').innerText = this.value + 'K'">
-              <span id="income-label" class="income-badge">20K</span>
+            <!-- Footer -->
+            <div class="form-footer">
+                <button type="submit" class="create-btn">Create</button>
             </div>
-          </div>
-        </div>
+        </form>
+    </div>
 
-        <!-- Upload Profile Picture & Age -->
-        <div class="row">
-          <div class="form-group">
-            <label for="profile">Upload Profile Picture</label>
-            <input type="file" id="profile" class="file-input">
-          </div>
-          <div class="form-group">
-            <label for="age">Age</label>
-            <input type="number" id="age" value="18" min="1" max="120">
-          </div>
-        </div>
-
-        <!-- Bio -->
-        <div class="form-group">
-          <label for="bio">Bio</label>
-          <textarea id="bio" rows="3"></textarea>
-        </div>
-
-      </div>
-
-      <!-- Footer -->
-      <div class="form-footer">
-        <button type="submit" class="create-btn">Create</button>
-      </div>
-
-    </form>
-  </div>
+    <!-- Password Match Validation -->
+    <script>
+        function validateForm() {
+            const pass = document.getElementById('pass').value;
+            const cpass = document.getElementById('cpass').value;
+            if (pass !== cpass) {
+                alert('Passwords do not match!');
+                return false;
+            }
+            alert('Account Created Successfully!');
+            return false;
+        }
+    </script>
 
 </body>
-</html>
